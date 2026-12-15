@@ -3,7 +3,7 @@
         {
             "type": "cppbuild",
             "label": "Build",
-            "command": "C:\\mingw64\\bin\\g++.exe",
+            "command": "g++.exe",
             "args": [
                 "-fdiagnostics-color=always",
                 "main.cpp",
