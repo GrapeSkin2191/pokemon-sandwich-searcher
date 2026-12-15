@@ -9,6 +9,7 @@
                 "main.cpp",
                 "data.cpp",
                 "calculator.cpp",
+                "utils.cpp",
                 "-std=c++17",
                 "-O2",
                 "-Wall",

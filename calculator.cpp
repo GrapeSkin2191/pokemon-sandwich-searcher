@@ -49,7 +49,7 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
     Pair top_flavors[2];
     getTopK(flavors, top_flavors);
 
-    int ing_count[MAX_INGREDIENT_ID + 1];
+    int ing_count[MAX_INGREDIENT_ID + 1] = {};
     int ing_limit = players <= 2 ? 12 : players * 6;
     int delicious = 3;
     for (const auto &ing : fillings) {
@@ -159,6 +159,8 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
             break;
         result.count = i + 1;
         result.powers[i] = top_powers[i].num;
+        if (result.powers[i] == Powers::Egg)
+            result.types[i] = -1;
     }
 
     return result;
