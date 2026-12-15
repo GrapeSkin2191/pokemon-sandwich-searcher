@@ -1,6 +1,5 @@
 #pragma once
 
-#include "json.hpp"
 #include <string>
 #include <vector>
 
@@ -47,16 +46,17 @@ enum Types {
     TYPE_COUNT
 };
 
-extern const int primes[5];
-extern int flavor_map[FLAVOR_COUNT];
-extern nlohmann::json flavor_powers;
-void loadFlavorInfo(const std::string &map_path, const std::string &powers_path);
-
-extern int delicious_mod[4];
-void loadTypeInfo(const std::string &path);
-
-extern int level_threshold[3];
-void loadLevelThreshold(const std::string &path);
+constexpr int flavor_bonus[FLAVOR_COUNT][FLAVOR_COUNT] = {
+    // SWEET, SALTY, SOUR, BITTER, HOT
+    {Egg, Egg, Catch, Egg, Raid},                      // SWEET
+    {Encounter, Encounter, Encounter, Exp, Encounter}, // SALTY
+    {Catch, Teensy, Teensy, Teensy, Teensy},           // SOUR
+    {Item, Exp, Item, Item, Item},                     // BITTER
+    {Raid, Humungo, Humungo, Humungo, Humungo}         // HOT
+};
+constexpr int delicious_mod[4] = {-500, 0, 20, 100};
+constexpr int level_threshold[3] = {1, 200, 400};
+constexpr int MAX_INGREDIENT_ID = 58;
 
 struct Ingredient {
     std::string name;
@@ -65,6 +65,7 @@ struct Ingredient {
     int flavors[FLAVOR_COUNT];
     int powers[POWER_COUNT];
     int types[TYPE_COUNT];
+    bool is_herba;
 };
 
 std::vector<Ingredient> loadIngredientFromMap(const std::string &path);

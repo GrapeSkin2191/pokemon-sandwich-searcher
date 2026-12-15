@@ -32,7 +32,7 @@ void loadMaps() {
         types[i] = data[i];
     fin.close();
 }
-void printIngredient(Ingredient ing) {
+void printIngredient(const Ingredient &ing) {
     cout << "Ingredient: " << ing.name << '\n';
     cout << "Pieces: " << ing.pieces << '\n';
     cout << "Flavors: [";
@@ -63,9 +63,6 @@ Ingredient findIngredient(string name) {
 int main() {
     fillings = loadIngredientFromMap("data/fillings-map.json");
     condiments = loadIngredientFromMap("data/condiments-map.json");
-    loadFlavorInfo("data/taste-map.json", "data/taste-powers.json");
-    loadTypeInfo("data/deliciousness-poketype-points.json");
-    loadLevelThreshold("data/skill-level-point-table.json");
     loadMaps();
 
     vector<Ingredient> fill = {findIngredient("Ham")};

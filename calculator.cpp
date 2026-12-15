@@ -1,10 +1,10 @@
 #include "calculator.h"
 #include "data.h"
 #include <algorithm>
-#include <unordered_map>
+#include <climits>
 #include <vector>
 
-using std::string, std::unordered_map;
+using std::string;
 
 struct Pair {
     int num;
@@ -14,7 +14,19 @@ struct Pair {
         return value > other.value;
     }
 };
-
+template <int K, int N>
+void getTopK(const Pair (&arr)[N], Pair (&top)[K]) {
+    for (int i = 0; i < K; i++)
+        top[i] = {-1, INT_MIN};
+    for (int i = 0; i < N; i++) {
+        if (arr[i].value <= top[K - 1].value)
+            continue;
+        int j = K - 1;
+        for (; j > 0 && arr[i].value > top[j - 1].value; j--)
+            top[j] = top[j - 1];
+        top[j] = arr[i];
+    }
+}
 Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::vector<Ingredient> &condiments, int players) {
     Result result;
     result.star = result.count = 0;
@@ -33,24 +45,21 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
     for (const auto &ing : condiments)
         for (int i = 0; i < FLAVOR_COUNT; i++)
             flavors[i].value += ing.flavors[i];
-    std::stable_sort(flavors, flavors + FLAVOR_COUNT);
+    // std::stable_sort(flavors, flavors + FLAVOR_COUNT);
+    Pair top_flavors[2];
+    getTopK(flavors, top_flavors);
 
-    unordered_map<string, int> ing_count;
-    for (const auto &ing : fillings)
-        ing_count[ing.name] += ing.pieces;
-    int ing_limit = 12;
-    if (players == 3)
-        ing_limit = 18;
-    else if (players == 4)
-        ing_limit = 24;
-    int delicious = 1;
-    for (const auto &[name, cnt] : ing_count)
-        if (cnt > ing_limit) {
+    int ing_count[MAX_INGREDIENT_ID + 1];
+    int ing_limit = players <= 2 ? 12 : players * 6;
+    int delicious = 3;
+    for (const auto &ing : fillings) {
+        ing_count[ing.id] += ing.pieces;
+        if (ing_count[ing.id] > ing_limit) {
             delicious = 0;
             break;
         }
+    }
     if (delicious) {
-        delicious = 3;
         // 4-star sandwich if every flavor is at least 100
         for (int i = 0; i < FLAVOR_COUNT; i++)
             if (flavors[i].value < 100) {
@@ -70,7 +79,7 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
     // herba bonus
     int herba_count = 0;
     for (const auto &ing : condiments)
-        herba_count += (ing.name.find("Herba Mystica") != string::npos);
+        herba_count += ing.is_herba;
     if (herba_count >= 1)
         powers[Powers::Title].value += 10000;
     if (herba_count >= 2)
@@ -83,18 +92,10 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
         for (int i = 0; i < POWER_COUNT; i++)
             powers[i].value += ing.powers[i];
     // flavor combo match bonus
-    for (const auto &item : flavor_powers) {
-        int add_cnt = 1, taste_cnt = 1;
-        for (int i = 0; i < (int)item["tastes"].size(); i++) {
-            add_cnt *= primes[item["tastes"][i].get<int>()];
-            taste_cnt *= primes[flavor_map[flavors[i].num]];
-        }
-        if (add_cnt == taste_cnt) {
-            powers[item["skillType"].get<int>() - 1].value += item["power"].get<int>();
-            break;
-        }
-    }
-    std::stable_sort(powers, powers + POWER_COUNT);
+    powers[flavor_bonus[top_flavors[0].num][top_flavors[1].num]].value += 100;
+    // std::stable_sort(powers, powers + POWER_COUNT);
+    Pair top_powers[3];
+    getTopK(powers, top_powers);
 
     Pair types[TYPE_COUNT];
     for (int i = 0; i < TYPE_COUNT; i++) {
@@ -111,7 +112,9 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
     // delicious modifier
     for (int i = 0; i < TYPE_COUNT; i++)
         types[i].value += delicious_mod[delicious];
-    std::stable_sort(types, types + TYPE_COUNT);
+    // std::stable_sort(types, types + TYPE_COUNT);
+    Pair top_types[3];
+    getTopK(types, top_types);
 
     // decide final types
     auto addFinalType = [&](int x, Pair type) {
@@ -127,35 +130,35 @@ Result calculate_sandwich(const std::vector<Ingredient> &fillings, const std::ve
     };
     if (delicious == 0) {
         for (int i = 0; i < 3; i++) {
-            if (types[i].value <= 0)
+            if (top_types[i].value <= 0)
                 break;
-            addFinalType(i, types[i]);
+            addFinalType(i, top_types[i]);
         }
     } else {
         int count = 0;
-        if (types[0].value > 0)
-            addFinalType(count++, types[0]);
-        if (types[0].value > 300)
-            addFinalType(count++, types[0]);
-        if (types[0].value > 500)
-            addFinalType(count++, types[0]);
+        if (top_types[0].value > 0)
+            addFinalType(count++, top_types[0]);
+        if (top_types[0].value > 300)
+            addFinalType(count++, top_types[0]);
+        if (top_types[0].value > 500)
+            addFinalType(count++, top_types[0]);
         if (count < 3) {
-            types[0].value = types[0].value / 3 - 20;
-            types[1].value /= 2;
-            std::stable_sort(types, types + 3);
+            top_types[0].value = top_types[0].value / 3 - 20;
+            top_types[1].value /= 2;
+            std::stable_sort(top_types, top_types + 3);
             // add remaining types one by one
-            if (types[0].value > 0)
-                addFinalType(count++, types[0]);
-            if (count < 3 && types[1].value > 0)
-                addFinalType(count++, types[1]);
+            if (top_types[0].value > 0)
+                addFinalType(count++, top_types[0]);
+            if (count < 3 && top_types[1].value > 0)
+                addFinalType(count++, top_types[1]);
         }
     }
 
     for (int i = 0; i < 3; i++) {
-        if (result.types[i] < 0 || powers[i].value <= 0)
+        if (result.types[i] < 0 || top_powers[i].value <= 0)
             break;
         result.count = i + 1;
-        result.powers[i] = powers[i].num;
+        result.powers[i] = top_powers[i].num;
     }
 
     return result;
