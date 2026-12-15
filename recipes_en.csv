@@ -1,0 +1,145 @@
+﻿Type for Sparkling Power and Title Power,Third Meal Power,Valid Herba Mystica Pair Count,Fillings,Non-Herba Mystica Condiments,Recipes with the Same Valid Pair Count,Filling Combination Index,Non-Herba Mystica Condiment Combination Index,Bitter Herba Mystica + Bitter Herba Mystica,Bitter Herba Mystica + Spicy Herba Mystica,Bitter Herba Mystica + Salty Herba Mystica,Bitter Herba Mystica + Sour Herba Mystica,Bitter Herba Mystica + Sweet Herba Mystica,Spicy Herba Mystica + Spicy Herba Mystica,Spicy Herba Mystica + Salty Herba Mystica,Spicy Herba Mystica + Sour Herba Mystica,Spicy Herba Mystica + Sweet Herba Mystica,Salty Herba Mystica + Salty Herba Mystica,Salty Herba Mystica + Sour Herba Mystica,Salty Herba Mystica + Sweet Herba Mystica,Sour Herba Mystica + Sour Herba Mystica,Sour Herba Mystica + Sweet Herba Mystica,Sweet Herba Mystica + Sweet Herba Mystica
+Normal,Egg Power,3,Tofu ×1,None,12957947,31,0,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Normal,Catching Power,14,Fried Fillet ×5,None,427,539252,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Normal,Exp. Point Power,12,Chorizo ×3 / Herbed Sausage ×2,None,184,456806,0,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Normal,Item Drop Power,14,Banana ×2 / Jalapeno ×1 / Kiwi ×1 / Watercress ×1,Marmalade ×2,9,285496,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Normal,Raid Power,13,Fried Fillet ×5 / Watercress ×1,Chili Sauce ×1 / Pepper ×1,6,3902635,48,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Normal,Humungo Power,14,Noodles ×1 / Potato Salad ×2 / Rice ×3,Horseradish ×1,150,4453539,5,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Normal,Teensy Power,4,Cheese ×1,Mayonnaise ×1,2129878,5,9,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Egg Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Normal,Encounter Power,14,Avocado ×1 / Bacon ×1 / Cucumber ×1 / Green Bell Pepper ×1 / Tofu ×1,None,428492,166194,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Fighting,Egg Power,3,Pickle ×1,Butter ×1,5665340,21,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Fighting,Catching Power,14,Fried Fillet ×2 / Potato Tortilla ×3,None,550,541891,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Fighting,Exp. Point Power,13,Sliced Egg ×2 / Herbed Sausage ×2 / Watercress ×2,Yogurt ×2,1,3773459,189,✓,✓,✓,✓,✓,✓,Encounter Power,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Fighting,Item Drop Power,14,Apple ×1 / Basil ×1 / Jalapeno ×1 / Kiwi ×1 / Strawberry ×1,Marmalade ×2,70,113639,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Fighting,Raid Power,13,Fried Fillet ×2 / Potato Tortilla ×3 / Watercress ×1,Chili Sauce ×1 / Pepper ×1,5,3922095,48,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Fighting,Humungo Power,15,Noodles ×3 / Rice ×3,Curry Powder ×1 / Marmalade ×1,11,4442855,74,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Fighting,Teensy Power,4,Pickle ×1,None,5628278,21,0,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Egg Power,✓,Catching Power,Catching Power
+Fighting,Encounter Power,14,Avocado ×1 / Bacon ×2 / Pickle ×2,None,580246,163661,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Flying,Egg Power,3,Apple ×1,Butter ×1,9261113,0,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Flying,Catching Power,14,Fried Fillet ×5 / Prosciutto ×1,None,312,3902627,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Flying,Exp. Point Power,13,Chorizo ×1 / Sliced Egg ×3 / Watercress ×2,Yogurt ×2,2,3448037,189,✓,✓,✓,✓,✓,✓,Encounter Power,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Flying,Item Drop Power,14,Apple ×3 / Jalapeno ×1 / Watercress ×1,Marmalade ×2,38,82688,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Flying,Raid Power,12,Basil ×1 / Fried Fillet ×5,Ketchup ×2,18,2754472,112,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Flying,Humungo Power,14,Noodles ×1 / Rice ×5,Curry Powder ×1 / Ketchup ×1,4,4457165,73,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Flying,Teensy Power,4,Sliced Egg ×1,Mayonnaise ×1,2801556,9,9,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Egg Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Flying,Encounter Power,14,Avocado ×2 / Bacon ×1 / Prosciutto ×2,None,910190,157166,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Poison,Egg Power,3,Green Bell Pepper ×1,Butter ×1,4493531,11,1,Item Drop Power,Item Drop Power,Exp. Point Power,Item Drop Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Poison,Catching Power,14,Fried Fillet ×2 / Green Bell Pepper ×1 / Potato Tortilla ×3,None,311,3907851,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Poison,Exp. Point Power,12,Cheese ×1 / Chorizo ×4 / Herbed Sausage ×1,Marmalade ×1,151,2950114,8,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Poison,Item Drop Power,14,Apple ×1 / Jalapeno ×1 / Kiwi ×2,Marmalade ×2,923,14685,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Poison,Raid Power,12,Basil ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Ketchup ×2,17,2757111,112,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Poison,Humungo Power,15,Noodles ×3 / Potato Salad ×1 / Rice ×2,Curry Powder ×1 / Marmalade ×1,1,4442625,74,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Poison,Teensy Power,4,Green Bell Pepper ×1,Ketchup ×1,6359088,11,7,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Poison,Encounter Power,14,Avocado ×2 / Bacon ×1 / Green Bell Pepper ×2,None,1193962,156921,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Ground,Egg Power,3,Ham ×1,Jam ×1,6638220,12,6,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Ground,Catching Power,14,Fried Fillet ×5 / Ham ×1,None,337,3902614,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Ground,Exp. Point Power,12,Cheese ×1 / Chorizo ×2 / Sliced Egg ×1 / Herbed Sausage ×2,Mustard ×1,212,2951011,10,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Ground,Item Drop Power,14,Jalapeno ×1 / Kiwi ×1 / Pineapple ×2,Marmalade ×2,224,73704,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Ground,Raid Power,13,Fried Fillet ×5 / Watercress ×1,Chili Sauce ×1 / Mustard ×1,3,3902635,45,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Ground,Humungo Power,13,Noodles ×5 / Potato Salad ×1,Vinegar ×1 / Whipped Cream ×1,28,4442127,182,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Ground,Teensy Power,4,Ham ×1,Vinegar ×1,4026738,12,15,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Egg Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Ground,Encounter Power,14,Avocado ×2 / Bacon ×1 / Ham ×2,None,1165764,156945,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Rock,Egg Power,3,Bacon ×1,Jam ×1,4713710,2,6,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Rock,Catching Power,14,Bacon ×1 / Fried Fillet ×2 / Potato Tortilla ×3,None,311,2055487,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Rock,Exp. Point Power,13,Cherry Tomatoes ×1 / Chorizo ×1 / Sliced Egg ×3 / Herbed Sausage ×1,Marmalade ×1 / Yogurt ×1,3,3195162,134,✓,✓,✓,✓,✓,✓,Encounter Power,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Rock,Item Drop Power,15,Bacon ×1 / Jalapeno ×4 / Kiwi ×1,Olive Oil ×2,26,2129100,154,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Rock,Raid Power,13,Fried Fillet ×2 / Potato Tortilla ×3 / Watercress ×1,Chili Sauce ×1 / Mustard ×1,3,3922095,45,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Rock,Humungo Power,14,Noodles ×3 / Rice ×3,Marmalade ×1 / Mustard ×1,1,4442855,126,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓,✓,✓,✓
+Rock,Teensy Power,4,Bacon ×1,Vinegar ×1,4318725,2,15,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Rock,Encounter Power,14,Avocado ×2 / Bacon ×3,None,1157297,156660,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Bug,Egg Power,3,Banana ×1,Butter ×1,5824851,3,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Bug,Catching Power,14,Bacon ×1 / Fried Fillet ×5,Butter ×1,438,2052848,1,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Bug,Exp. Point Power,12,Cheese ×1 / Chorizo ×3 / Herbed Sausage ×2,Butter ×1,152,2950282,1,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Bug,Item Drop Power,14,Apple ×1 / Banana ×1 / Jalapeno ×1 / Kiwi ×1 / Potato Salad ×1 / Watercress ×1,Marmalade ×2,12,900609,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Bug,Raid Power,12,Basil ×1 / Fried Fillet ×5,Butter ×2,15,2754472,19,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Bug,Humungo Power,15,Noodles ×2 / Potato Salad ×3 / Rice ×1,Curry Powder ×1 / Marmalade ×1,2,4444639,74,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Bug,Teensy Power,4,Potato Salad ×1,None,3452088,23,0,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Egg Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Bug,Encounter Power,14,Bacon ×1 / Cherry Tomatoes ×2 / Green Bell Pepper ×1 / Hamburger ×1,None,328917,245192,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Ghost,Egg Power,3,Red Onion ×1,None,8709489,27,0,Item Drop Power,Item Drop Power,Exp. Point Power,Item Drop Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Ghost,Catching Power,14,Cucumber ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Butter ×1,384,3643990,1,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Ghost,Exp. Point Power,12,Chorizo ×1 / Herbed Sausage ×4,Curry Powder ×2,297,477470,70,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,Encounter Power,Teensy Power,✓,✓
+Ghost,Item Drop Power,14,Jalapeno ×1 / Kiwi ×1 / Pineapple ×1 / Strawberry ×1 / Watercress ×1,Olive Oil ×2,16,617997,154,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Ghost,Raid Power,12,Basil ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Butter ×2,15,2757111,19,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Ghost,Humungo Power,14,Noodles ×1 / Potato Salad ×3 / Rice ×2,Horseradish ×1 / Olive Oil ×1,9,4453309,91,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Ghost,Teensy Power,4,Potato Salad ×1,Olive Oil ×1,1874468,23,11,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Ghost,Encounter Power,14,Avocado ×1 / Red Bell Pepper ×1 / Red Onion ×1 / Smoked Fillet ×1 / Yellow Bell Pepper ×1,None,452615,221680,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Steel,Egg Power,3,Apple ×1,Peanut Butter ×1,8090022,0,12,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Steel,Catching Power,14,Fried Fillet ×5 / Hamburger ×1,None,213,3902615,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Steel,Exp. Point Power,12,Cheese ×1 / Chorizo ×2 / Sliced Egg ×2 / Herbed Sausage ×1,Peanut Butter ×1,126,2950896,12,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Steel,Item Drop Power,14,Apple ×3 / Basil ×1 / Jalapeno ×1 / Potato Salad ×1,Marmalade ×2,32,660615,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Steel,Raid Power,12,Basil ×1 / Fried Fillet ×5,Peanut Butter ×2,12,2754472,162,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Steel,Humungo Power,13,Noodles ×1 / Potato Salad ×5,Marmalade ×1 / Peanut Butter ×1,9,4453259,128,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Steel,Teensy Power,4,Hamburger ×1,Vinegar ×1,1874006,13,15,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Steel,Encounter Power,14,Avocado ×2 / Bacon ×1 / Hamburger ×2,None,992057,156968,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Fire,Egg Power,3,Basil ×1,Peanut Butter ×1,4682636,4,12,Item Drop Power,Item Drop Power,Exp. Point Power,Item Drop Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Fire,Catching Power,14,Fried Fillet ×2 / Potato Tortilla ×3 / Red Bell Pepper ×1,None,221,3922088,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Fire,Exp. Point Power,12,Cheese ×1 / Chorizo ×3 / Sliced Egg ×1 / Herbed Sausage ×1,Olive Oil ×1,72,2950167,11,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Fire,Item Drop Power,15,Jalapeno ×3 / Kiwi ×3,Curry Powder ×1 / Salt ×1,1,4319497,80,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Fire,Raid Power,12,Basil ×2 / Fried Fillet ×2 / Potato Tortilla ×2,Mayonnaise ×2,28,2574755,135,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,Catching Power
+Fire,Humungo Power,14,Noodles ×1 / Potato Salad ×2 / Rice ×3,Curry Powder ×1,67,4453539,4,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Fire,Teensy Power,4,Basil ×1,Mayonnaise ×1,4778984,4,9,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Fire,Encounter Power,14,Avocado ×2 / Bacon ×1 / Red Bell Pepper ×2,None,817147,157176,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Water,Egg Power,3,Cucumber ×1,Butter ×1,4280921,8,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Water,Catching Power,14,Cucumber ×1 / Fried Fillet ×5,None,262,3641351,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Water,Exp. Point Power,12,Cheese ×1 / Chorizo ×2 / Herbed Sausage ×3,Chili Sauce ×1,160,2952396,2,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Water,Item Drop Power,14,Apple ×2 / Basil ×1 / Pineapple ×2,Marmalade ×2,174,84969,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Water,Raid Power,13,Fried Fillet ×5 / Watercress ×1,Chili Sauce ×2,3,3902635,37,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Water,Humungo Power,14,Potato Salad ×2 / Rice ×4,Chili Sauce ×1,24,4485166,2,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Water,Teensy Power,4,Cucumber ×1,None,4387318,8,0,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Egg Power,✓,Catching Power,Catching Power
+Water,Encounter Power,14,Avocado ×1 / Bacon ×1 / Cucumber ×3,None,661625,166096,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Grass,Egg Power,3,Lettuce ×1,Butter ×1,5171503,18,1,Item Drop Power,Item Drop Power,Exp. Point Power,Item Drop Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Grass,Catching Power,14,Fried Fillet ×2 / Lettuce ×1 / Potato Tortilla ×3,None,227,3918925,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Grass,Exp. Point Power,12,Cheese ×1 / Chorizo ×2 / Sliced Egg ×3,Olive Oil ×1,104,2950891,11,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Grass,Item Drop Power,15,Basil ×1 / Jalapeno ×4,Cream Cheese ×1 / Olive Oil ×1,34,370896,62,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Grass,Raid Power,13,Basil ×1 / Fried Fillet ×1 / Potato Tortilla ×4,Chili Sauce ×1 / Pepper ×1,5,2773946,48,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Grass,Humungo Power,14,Noodles ×1 / Potato Salad ×1 / Rice ×4,Chili Sauce ×1 / Olive Oil ×1,5,4454414,46,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Grass,Teensy Power,4,Lettuce ×1,Mayonnaise ×1,3294907,18,9,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Grass,Encounter Power,14,Avocado ×1 / Bacon ×1 / Cucumber ×1 / Lettuce ×2,None,643538,166321,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Electric,Egg Power,3,Chorizo ×1,Jam ×1,7114851,7,6,Item Drop Power,Humungo Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Electric,Catching Power,14,Fried Fillet ×5 / Yellow Bell Pepper ×1,None,404,3902636,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Electric,Exp. Point Power,12,Cheese ×1 / Chorizo ×3 / Sliced Egg ×1 / Herbed Sausage ×1,Salt ×1,94,2950167,14,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Electric,Item Drop Power,14,Banana ×2 / Basil ×1 / Jalapeno ×1 / Kiwi ×1,Marmalade ×2,10,281830,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Electric,Raid Power,11,Basil ×1 / Fried Fillet ×5,Butter ×1 / Salt ×1,27,2754472,32,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,Exp. Point Power,✓,✓,✓,Catching Power,✓
+Electric,Humungo Power,14,Noodles ×3 / Potato Salad ×2 / Rice ×1,Curry Powder ×1 / Jam ×1,6,4442580,72,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Electric,Teensy Power,4,Yellow Bell Pepper ×1,Ketchup ×1,2205291,34,7,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Egg Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Electric,Encounter Power,14,Avocado ×2 / Bacon ×1 / Yellow Bell Pepper ×2,None,793088,157220,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Psychic,Egg Power,3,Onion ×1,Butter ×1,5673049,20,1,Item Drop Power,Humungo Power,Exp. Point Power,Item Drop Power,✓,Raid Power,Encounter Power,Humungo Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Psychic,Catching Power,14,Cherry Tomatoes ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Salt ×1,454,3272703,14,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Psychic,Exp. Point Power,12,Cheese ×1 / Chorizo ×2 / Sliced Egg ×1 / Herbed Sausage ×2,Vinegar ×1,227,2951011,15,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,Encounter Power,Encounter Power,✓,✓,✓
+Psychic,Item Drop Power,14,Basil ×1 / Jalapeno ×1 / Kiwi ×1 / Pineapple ×1 / Strawberry ×1,Marmalade ×1 / Vinegar ×1,8,371213,131,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Psychic,Raid Power,11,Basil ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Butter ×1 / Salt ×1,24,2757111,32,Exp. Point Power,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,Exp. Point Power,✓,✓,✓,Catching Power,✓
+Psychic,Humungo Power,14,Noodles ×3 / Potato Salad ×1 / Rice ×2,Horseradish ×1 / Vinegar ×1,7,4442625,95,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Psychic,Teensy Power,4,Basil ×1,Vinegar ×1,2433969,4,15,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Egg Power,✓,Catching Power,Catching Power
+Psychic,Encounter Power,14,Avocado ×1 / Bacon ×1 / Green Bell Pepper ×1 / Onion ×2,None,597929,167330,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Ice,Egg Power,3,Klawf Stick ×1,None,9471944,17,0,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Ice,Catching Power,14,Fried Fillet ×5 / Klawf Stick ×1,None,260,3902619,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Ice,Exp. Point Power,12,Basil ×1 / Chorizo ×1 / Sliced Egg ×3,Pepper ×2,100,349070,169,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,Encounter Power,Encounter Power,✓,✓,✓
+Ice,Item Drop Power,14,Apple ×3 / Basil ×1 / Jalapeno ×1,Marmalade ×2,58,82395,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Ice,Raid Power,12,Basil ×1 / Fried Fillet ×5,Mustard ×1 / Pepper ×1,12,2754472,148,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,Exp. Point Power,✓,✓,✓,Catching Power,✓
+Ice,Humungo Power,13,Noodles ×2 / Potato Salad ×2 / Rice ×2,Jam ×1 / Pepper ×1,1,4444684,106,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Ice,Teensy Power,4,Apple ×1,Mayonnaise ×1 / Pepper ×1,1499040,0,139,Item Drop Power,Humungo Power,Exp. Point Power,✓,Egg Power,Humungo Power,Humungo Power,✓,Raid Power,Encounter Power,✓,Egg Power,✓,Catching Power,Catching Power
+Ice,Encounter Power,14,Avocado ×1 / Bacon ×1 / Cucumber ×1 / Klawf Stick ×2,None,469069,166303,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Dragon,Egg Power,3,Avocado ×1,Butter ×1,3935858,1,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Dragon,Catching Power,14,Avocado ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Ketchup ×1,158,1619590,7,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Dragon,Exp. Point Power,12,Basil ×1 / Chorizo ×2 / Sliced Egg ×1 / Herbed Sausage ×1,Pepper ×2,63,348346,169,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,Encounter Power,Encounter Power,✓,✓,✓
+Dragon,Item Drop Power,14,Apple ×1 / Basil ×1 / Jalapeno ×1 / Kiwi ×2,Marmalade ×1 / Vinegar ×1,300,113625,131,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Dragon,Raid Power,12,Basil ×1 / Fried Fillet ×2 / Potato Tortilla ×3,Mustard ×1 / Pepper ×1,12,2757111,148,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,Exp. Point Power,✓,✓,✓,Catching Power,✓
+Dragon,Humungo Power,14,Potato Salad ×4 / Rice ×2,Wasabi ×1,21,4484061,16,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Dragon,Teensy Power,4,Chorizo ×1,Vinegar ×1,4317143,7,15,Item Drop Power,Humungo Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Dragon,Encounter Power,14,Avocado ×2 / Bacon ×1 / Cucumber ×1 / Green Bell Pepper ×1,None,301851,156846,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Dark,Egg Power,3,Herbed Sausage ×1,Jam ×1,3425761,14,6,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Dark,Catching Power,14,Fried Fillet ×5 / Smoked Fillet ×1,None,204,3902631,0,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Dark,Exp. Point Power,12,Basil ×1 / Sliced Egg ×2 / Herbed Sausage ×2,Yogurt ×2,167,356120,189,✓,✓,✓,✓,✓,✓,Encounter Power,✓,Raid Power,✓,Encounter Power,✓,✓,✓,✓
+Dark,Item Drop Power,14,Apple ×2 / Basil ×1 / Pineapple ×2 / Potato Salad ×1,Marmalade ×2,77,690448,124,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Egg Power,✓,✓,✓
+Dark,Raid Power,12,Basil ×2 / Fried Fillet ×4,Mayonnaise ×1 / Yogurt ×1,23,2574496,144,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,Catching Power
+Dark,Humungo Power,14,Noodles ×2 / Potato Salad ×4,Curry Powder ×1 / Jam ×1,19,4444634,72,✓,✓,✓,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Dark,Teensy Power,4,Smoked Fillet ×1,Mayonnaise ×1,3993659,29,9,Item Drop Power,Item Drop Power,Exp. Point Power,✓,Item Drop Power,Humungo Power,Encounter Power,✓,Raid Power,Encounter Power,✓,Encounter Power,✓,Catching Power,Catching Power
+Dark,Encounter Power,14,Avocado ×1 / Bacon ×1 / Cherry Tomatoes ×1 / Smoked Fillet ×2,None,750030,165669,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
+Fairy,Egg Power,3,Tomato ×1,Butter ×1,2165780,32,1,Item Drop Power,Item Drop Power,Exp. Point Power,Teensy Power,✓,Raid Power,Encounter Power,Teensy Power,Raid Power,Encounter Power,Encounter Power,✓,Catching Power,Catching Power,✓
+Fairy,Catching Power,14,Fried Fillet ×3 / Potato Tortilla ×2 / Tomato ×1,Vinegar ×1,143,3905259,15,✓,✓,✓,✓,✓,✓,✓,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Fairy,Exp. Point Power,13,Sliced Egg ×4 / Green Bell Pepper ×1 / Herbed Sausage ×1,Vinegar ×1 / Yogurt ×1,1,3760160,183,✓,✓,✓,✓,✓,✓,Encounter Power,✓,Raid Power,✓,✓,✓,✓,✓,✓
+Fairy,Item Drop Power,15,Basil ×1 / Cheese ×1 / Jalapeno ×4,Cream Cheese ×1 / Vinegar ×1,11,2627036,66,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓
+Fairy,Raid Power,12,Basil ×2 / Fried Fillet ×1 / Potato Tortilla ×3,Mayonnaise ×1 / Yogurt ×1,19,2577135,144,✓,✓,Exp. Point Power,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,Catching Power
+Fairy,Humungo Power,13,Noodles ×3 / Potato Salad ×3,Vinegar ×1 / Yogurt ×1,11,4442575,183,✓,✓,✓,✓,✓,✓,Encounter Power,✓,✓,Encounter Power,✓,✓,✓,✓,✓
+Fairy,Teensy Power,4,Jalapeno ×1,Vinegar ×1,5478174,15,15,Item Drop Power,Humungo Power,Exp. Point Power,✓,Egg Power,Humungo Power,Humungo Power,✓,Raid Power,Encounter Power,✓,Egg Power,✓,Catching Power,Catching Power
+Fairy,Encounter Power,14,Avocado ×1 / Bacon ×1 / Ham ×1 / Tomato ×2,None,201033,167720,0,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,Catching Power,✓
